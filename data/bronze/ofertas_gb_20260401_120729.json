@@ -1,0 +1,1652 @@
+{
+  "count": 6684,
+  "mean": 73835.57,
+  "results": [
+    {
+      "id": "5684236764",
+      "longitude": -1.396914,
+      "salary_max": 63100.41,
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Simplyhealth"
+      },
+      "contract_type": "contract",
+      "description": "We’re not just your average health company; we’re aiming to revolutionise access to healthcare in the UK by offering innovative health and wellbeing solutions that are affordable, accessible, and effective. From preventive care to comprehensive medical support, we aim to empower individuals to take charge of their health, inspiring them to make the most of their wellbeing. Added to that we’re the first health insurer in the UK to be awarded B-Corp status in recognition of our significant achiev…",
+      "location": {
+        "display_name": "Ocean Village, Southampton",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "South East England",
+          "Hampshire",
+          "Southampton",
+          "Ocean Village"
+        ]
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTY4NDIzNjc2NCIsInMiOiJWR29UbDdJdDhSR3FqckpyVHVKVDl3In0.bEqVFGmXOBcULqvyA4QyTiihbjMFWN-tiurnx53ZfXk",
+      "latitude": 50.908035,
+      "salary_min": 63100.41,
+      "created": "2026-03-31T16:54:44Z",
+      "contract_time": "full_time",
+      "title": "Salesforce Data Engineer - 12 month FTC",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_is_predicted": "1",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5684236764?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=6C7D40319CBD4CBE4B58B079AE97B278A18BED81"
+    },
+    {
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "South East England",
+          "Hampshire",
+          "Winchester",
+          "Abbotts Barton"
+        ],
+        "display_name": "Abbotts Barton, Winchester"
+      },
+      "description": "We’re not just your average health company; we’re aiming to revolutionise access to healthcare in the UK by offering innovative health and wellbeing solutions that are affordable, accessible, and effective. From preventive care to comprehensive medical support, we aim to empower individuals to take charge of their health, inspiring them to make the most of their wellbeing. Added to that we’re the first health insurer in the UK to be awarded B-Corp status in recognition of our significant achiev…",
+      "contract_type": "contract",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVkdvVGw3SXQ4UkdxanJKclR1SlQ5dyIsImkiOiI1Njg0MjM2NzYwIn0.xGVIRMNrYanSVba2h8ZyNcv6RJWtdyMJ1zHo2oP3H_k",
+      "latitude": 51.075629,
+      "longitude": -1.316338,
+      "id": "5684236760",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Simplyhealth"
+      },
+      "salary_max": 63392.83,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5684236760?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=911C2568BB5B1B731BBB948AAA980FD19EA3230A",
+      "salary_is_predicted": "1",
+      "created": "2026-03-31T16:54:44Z",
+      "contract_time": "full_time",
+      "salary_min": 63392.83,
+      "title": "Salesforce Data Engineer - 12 month FTC",
+      "__CLASS__": "Adzuna::API::Response::Job"
+    },
+    {
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5684236762?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=E0AC4332F20B4103DCB5077656D32A642C19BC3E",
+      "salary_is_predicted": "1",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Salesforce Data Engineer - 12 month FTC",
+      "contract_time": "full_time",
+      "created": "2026-03-31T16:54:44Z",
+      "salary_min": 67317.22,
+      "latitude": 51.428224,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVkdvVGw3SXQ4UkdxanJKclR1SlQ5dyIsImkiOiI1Njg0MjM2NzYyIn0.jn6EFWaALsJAry4K3jHtouOVVm1C0k_wcPi6GJj8lAs",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "South East England",
+          "Berkshire",
+          "Reading",
+          "Englefield"
+        ],
+        "display_name": "Englefield, Reading"
+      },
+      "description": "We’re not just your average health company; we’re aiming to revolutionise access to healthcare in the UK by offering innovative health and wellbeing solutions that are affordable, accessible, and effective. From preventive care to comprehensive medical support, we aim to empower individuals to take charge of their health, inspiring them to make the most of their wellbeing. Added to that we’re the first health insurer in the UK to be awarded B-Corp status in recognition of our significant achiev…",
+      "contract_type": "contract",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Simplyhealth"
+      },
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "salary_max": 67317.22,
+      "longitude": -1.099804,
+      "id": "5684236762"
+    },
+    {
+      "contract_time": "full_time",
+      "created": "2026-03-31T16:54:44Z",
+      "salary_min": 65287.47,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Salesforce Data Engineer - 12 month FTC",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5684236765?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=9EB42F56598B8EACF5E9BD6CD3C31A02FEAD4DC7",
+      "salary_is_predicted": "1",
+      "longitude": -1.089764,
+      "id": "5684236765",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Simplyhealth"
+      },
+      "salary_max": 65287.47,
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "description": "We’re not just your average health company; we’re aiming to revolutionise access to healthcare in the UK by offering innovative health and wellbeing solutions that are affordable, accessible, and effective. From preventive care to comprehensive medical support, we aim to empower individuals to take charge of their health, inspiring them to make the most of their wellbeing. Added to that we’re the first health insurer in the UK to be awarded B-Corp status in recognition of our significant achiev…",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "South East England",
+          "Hampshire",
+          "Basingstoke",
+          "Cliddesden"
+        ],
+        "display_name": "Cliddesden, Basingstoke"
+      },
+      "contract_type": "contract",
+      "latitude": 51.265849,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTY4NDIzNjc2NSIsInMiOiJWR29UbDdJdDhSR3FqckpyVHVKVDl3In0.8cULJc7gtXyKAeyl6rw16gvo1jvgz-gXK21sMDSEBAI"
+    },
+    {
+      "id": "5684236763",
+      "longitude": -1.47835,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "salary_max": 59491.94,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Simplyhealth"
+      },
+      "contract_type": "contract",
+      "description": "We’re not just your average health company; we’re aiming to revolutionise access to healthcare in the UK by offering innovative health and wellbeing solutions that are affordable, accessible, and effective. From preventive care to comprehensive medical support, we aim to empower individuals to take charge of their health, inspiring them to make the most of their wellbeing. Added to that we’re the first health insurer in the UK to be awarded B-Corp status in recognition of our significant achiev…",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "South East England",
+          "Hampshire",
+          "Andover"
+        ],
+        "display_name": "Andover, Hampshire"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTY4NDIzNjc2MyIsInMiOiJWR29UbDdJdDhSR3FqckpyVHVKVDl3In0.JyuBJFYVvZBVpdweYLjJjAnj6LFQJQSigr2ai6ZSi8E",
+      "latitude": 51.209301,
+      "salary_min": 59491.94,
+      "created": "2026-03-31T16:54:44Z",
+      "contract_time": "full_time",
+      "title": "Salesforce Data Engineer - 12 month FTC",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_is_predicted": "1",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5684236763?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=CF7533045C5C962E673CA7C9AA66F7FF723E0F0B"
+    },
+    {
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Data Engineer",
+      "salary_min": 60000,
+      "contract_time": "full_time",
+      "created": "2026-04-01T01:07:49Z",
+      "salary_is_predicted": "0",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5684597287?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=73E4D9DA858551E9E6FAB8FC55471A6BEF3CE9C2",
+      "salary_max": 60000,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "company": {
+        "display_name": "Gold Group",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "id": "5684597287",
+      "longitude": -0.02806,
+      "latitude": 51.451818,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTY4NDU5NzI4NyIsInMiOiJWR29UbDdJdDhSR3FqckpyVHVKVDl3In0.jp3VQMc0hidkzSL1mdxoQ4UOcywD86ckrCMhKM6Z-R0",
+      "contract_type": "permanent",
+      "description": "Data Engineer ?? Location: Surrey ?? Salary: £50k - £60k  Benefits| ?? Type: Full-time/Permanent - Hybrid Data Engineer Overview I am hiring for my financial services client in Surrey who are looking for a Data Engineer to design, build, and support data solutions and reporting systems. You'll work closely with business stakeholders to deliver high-quality data pipelines, SQL solutions, and Power BI dashboards. As a Data Engineer you will need to have experience using Power BI and Microsoft Fab…",
+      "location": {
+        "area": [
+          "UK",
+          "London",
+          "South East London"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "South East London, London"
+      }
+    },
+    {
+      "title": "Data Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_min": 55000,
+      "created": "2026-03-27T19:58:01Z",
+      "salary_is_predicted": "0",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5680462133?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=26E2E4652E6CE78CD9A6C3BA83681E17CDB7FE0D",
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "salary_max": 55000,
+      "company": {
+        "display_name": "Spectrum It Recruitment Limited",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "id": "5680462133",
+      "longitude": -1.08402,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTY4MDQ2MjEzMyIsInMiOiJWR29UbDdJdDhSR3FqckpyVHVKVDl3In0.e_wq93fWu5qVytiX4eGhAvE4L92BN3ThCkFuJ-erUU0",
+      "latitude": 51.262501,
+      "contract_type": "permanent",
+      "description": "We are seeking a motivated Data Engineer for an excellent client in Basingstoke. You will be responsible for the maintenance and growth of the Data Warehouse and Data Pipelines. You will work closely with the Senior Data Engineer, Data Analysts, and Finance Team to integrate new data sources, model processes, deliver enhancements, and expand functionality. This is a hybrid role with the expectation to be on-site 3 days per week. Skills required: Strong SQL skills (PostgreSQL or Snowflake prefer…",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "South East England",
+          "Hampshire",
+          "Basingstoke"
+        ],
+        "display_name": "Basingstoke, Hampshire"
+      }
+    },
+    {
+      "created": "2026-03-04T03:13:47Z",
+      "id": "5653225324",
+      "salary_min": 50000,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "MCS Group"
+      },
+      "title": "Data Engineer",
+      "salary_max": 50000,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "description": "We're partnering with a globally recognised FinTech organisation undergoing significant growth to hire a Data Engineer . This role will focus on designing and enhancing data pipelines that underpin market abuse surveillance across trading and communications platforms. You'll be responsible for ensuring data reliability, integrity, scalability, and regulatory compliance across both structured and unstructured datasets. Working across engineering and operational functions, you'll support business…",
+      "location": {
+        "display_name": "Belfast, Northern Ireland",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "Northern Ireland",
+          "Belfast"
+        ]
+      },
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5653225324?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=6ACA76BD13CF5FDEFC94AF787C93A9F472D2DD53",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTY1MzIyNTMyNCIsInMiOiJWR29UbDdJdDhSR3FqckpyVHVKVDl3In0.9wqCEN8KaiJqeLRhmxzT266wBmeshrFg2fOLRrJf_98",
+      "salary_is_predicted": "0"
+    },
+    {
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5658488499?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=78836875663B6D0FA416ECBA0B6CACF3E44C7815",
+      "salary_is_predicted": "0",
+      "created": "2026-03-08T10:45:21Z",
+      "salary_min": 65000,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Senior Data Engineer",
+      "location": {
+        "area": [
+          "UK",
+          "South East England",
+          "Oxfordshire",
+          "Abingdon"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Abingdon, Oxfordshire"
+      },
+      "description": "Your new company An established and fast-growing technology organisation is on a mission to transform digital connectivity across the UK. With a focus on building and operating high-speed fibre networks, the business is committed to delivering world-class broadband services to communities and supporting a data-driven future. You'll be joining a forward-thinking environment that values innovation, collaboration, and continuous improvement. Your new role As a Senior Data Engineer, you will play a…",
+      "contract_type": "permanent",
+      "latitude": 51.670101,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVkdvVGw3SXQ4UkdxanJKclR1SlQ5dyIsImkiOiI1NjU4NDg4NDk5In0.eFhLhmUb7zAds-KcCqh9gooPd3UvPlBzAymqWwnjP3s",
+      "longitude": -1.28501,
+      "id": "5658488499",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Hays"
+      },
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "salary_max": 65000
+    },
+    {
+      "location": {
+        "display_name": "Belfast, Northern Ireland",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "Northern Ireland",
+          "Belfast"
+        ]
+      },
+      "description": "MCS Group is working with an AI enabled software house who is seeking an experienced Contract Data Engineer to support a key automation initiative. This role will focus on building scalable automation across their data platform while supporting migration and modernisation of existing data infrastructure. This is an excellent contract/project for someone who has previously worked on data migration, cloud transformation, or platform modernisation projects, and enjoys building robust, automated da…",
+      "contract_type": "contract",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5657110728?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=7EB8588BD180DA4312D1342DDAB7F7E5A23DA373",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVkdvVGw3SXQ4UkdxanJKclR1SlQ5dyIsImkiOiI1NjU3MTEwNzI4In0.3tUmzKoL6RS3NHbHYBoSHj97RNVHZfqGM4vU-1bGLUc",
+      "salary_is_predicted": "0",
+      "created": "2026-03-07T03:09:58Z",
+      "id": "5657110728",
+      "salary_min": 95000,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "display_name": "MCS Group",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "title": "Contract Data Engineer",
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "salary_max": 95000
+    },
+    {
+      "salary_max": 80000,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "MCS Group"
+      },
+      "title": "Senior Data Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_min": 80000,
+      "id": "5666101853",
+      "created": "2026-03-15T03:59:15Z",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTY2NjEwMTg1MyIsInMiOiJWR29UbDdJdDhSR3FqckpyVHVKVDl3In0.bWyRbGkm0GfY8AwS2MOVSd-CdyvboXGvfCdUN-C4OnU",
+      "salary_is_predicted": "0",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5666101853?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=B1C926017BBA7CAC78F0328B3CC8AF580E0CF477",
+      "location": {
+        "area": [
+          "UK",
+          "Northern Ireland",
+          "Belfast"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Belfast, Northern Ireland"
+      },
+      "description": "MCS Group is exclusively supporting a fast-growing, well-established technology company in Northern Ireland in their search for a Senior Data Engineer. Our client is expanding its Data Engineering team and is looking for an experienced Data Engineer to help shape the next phase of its data capabilities. This team is responsible for building a modern, scalable platform that transforms large volumes of proprietary data into meaningful insights, advanced analytics, and AI-driven products. If you e…"
+    },
+    {
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTY4NDEzMjMyMiIsInMiOiJWR29UbDdJdDhSR3FqckpyVHVKVDl3In0.lSrHZg3dgrYVb0OKgvB-wq0_gJAPsD6yRuoJbZp10Gs",
+      "salary_is_predicted": "0",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5684132322?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=F0E7395740DE5A61D7DF077405F7668C972560C6",
+      "contract_type": "permanent",
+      "description": "Lead Data Engineer Salary: £75K - £85K Location: Manchester hybrid Data Idols are working with a highly data-driven organisation that's investing heavily in its cloud data platform and looking for a Lead Data Engineer to play a key role in that journey. The Opportunity This position sits within a modern, evolving data function, focused on building scalable, high-performance data solutions on GCP, with BigQuery at the core. You'll have real influence over how the platform is shaped, setting tech…",
+      "location": {
+        "display_name": "Manchester, Greater Manchester",
+        "area": [
+          "UK",
+          "North West England",
+          "Greater Manchester",
+          "Manchester"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "salary_max": 85000,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "THE IDOLS GROUP LIMITED"
+      },
+      "title": "Lead Data Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_min": 85000,
+      "id": "5684132322",
+      "created": "2026-03-31T13:04:37Z"
+    },
+    {
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Lead Data Engineer",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Ocho"
+      },
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "salary_max": 85000,
+      "created": "2026-03-30T15:00:34Z",
+      "id": "5683172752",
+      "salary_min": 85000,
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5683172752?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=171D8C82D9E84584159EF225B279AC098E816ABE",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTY4MzE3Mjc1MiIsInMiOiJWR29UbDdJdDhSR3FqckpyVHVKVDl3In0.g_l1fj5mM81q-k0WQCAjoYqWE7ROMj96RYz9nyW0zZM",
+      "salary_is_predicted": "0",
+      "location": {
+        "area": [
+          "UK",
+          "Northern Ireland",
+          "Belfast"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Belfast, Northern Ireland"
+      },
+      "description": "Lead Data Engineer Location: Belfast (Hybrid) Eligibility: UK work authorisation required (no sponsorship available) Are you a Lead Data Engineer who enjoys building data platforms at scale while leading teams and shaping best practice? This is a hands on leadership role where you'll design and deliver scalable data solutions, while mentoring engineers and influencing technical direction. Why join? * Lead delivery of large scale data platforms * Combine hands on engineering with team leadership…"
+    },
+    {
+      "salary_is_predicted": "0",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVkdvVGw3SXQ4UkdxanJKclR1SlQ5dyIsImkiOiI1NjUxOTg5MTI5In0.Ccy4jd4lsQM6DroGrFEl0omWtyo8yz_sOuEnGhQAoP0",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5651989129?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=D4F0BB2776D1A9BB82BFB4E94A25D8EEE4231EBE",
+      "contract_type": "permanent",
+      "location": {
+        "display_name": "Belfast, Northern Ireland",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "Northern Ireland",
+          "Belfast"
+        ]
+      },
+      "description": "Senior Data Engineer Overview Ocho is delighted to be working on behalf of our client to appoint a Senior Data Engineer to join a critical Trade Surveillance Technology function. This team is responsible for ingesting and processing all trade and order activity across the business to detect potential market abuse. It is a regulatory-critical function with strong focus on data completeness, controls and quality. A major data controls programme is nearing completion, with consultants rolling off …",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "salary_max": 65000,
+      "title": "Senior Data Engineer",
+      "company": {
+        "display_name": "Ocho",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_min": 65000,
+      "id": "5651989129",
+      "created": "2026-03-03T04:02:02Z"
+    },
+    {
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Quickline Communications"
+      },
+      "salary_max": 37456.35,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "engineering-jobs",
+        "label": "Engineering Jobs"
+      },
+      "longitude": -0.459647,
+      "id": "5666267230",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTY2NjI2NzIzMCIsInMiOiJWR29UbDdJdDhSR3FqckpyVHVKVDl3In0.8xEMTYgJ_45vL-8Lval3qEDXIHciod8w_jAAFAI-ydw",
+      "latitude": 53.765058,
+      "location": {
+        "display_name": "Kirk Ella, Hull",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "Yorkshire And The Humber",
+          "East Riding Of Yorkshire",
+          "Hull",
+          "Kirk Ella"
+        ]
+      },
+      "description": "Lead Data Engineer We're Quickline, and we believe everyone deserves great internet. Whoever you are, wherever you are and whatever you do online. So we're on a mission to provide just that. Lightning fast, reliable broadband that reaches the places other providers leave behind. Our mission relies on a team full of inspiring people, and we're looking for a Lead Data Engineer to build and strengthen the foundations of our data platform, delivering reliable pipelines, governed, high-quality data …",
+      "contract_type": "permanent",
+      "title": "Lead Data Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "created": "2026-03-15T09:15:33Z",
+      "salary_min": 37456.35,
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5666267230?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=0D87B624EDB6F5DFA44A0CFF264B78A851FDA1D2",
+      "salary_is_predicted": "1"
+    },
+    {
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "display_name": "Ocho",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "title": "Staff Data Engineer",
+      "salary_max": 85000,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "contract_time": "full_time",
+      "created": "2026-03-19T03:59:52Z",
+      "id": "5671606233",
+      "salary_min": 85000,
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5671606233?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=B8EDECE4779E0A83DAD3D97A4C3973B96C130E9D",
+      "salary_is_predicted": "0",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVkdvVGw3SXQ4UkdxanJKclR1SlQ5dyIsImkiOiI1NjcxNjA2MjMzIn0.fu4bMJYrvWT761_ipmAZsazHX3oQLHLZo73BBQfP8zE",
+      "location": {
+        "area": [
+          "UK",
+          "Northern Ireland",
+          "Belfast"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Belfast, Northern Ireland"
+      },
+      "description": "Job description. Staff Data Engineer Location: Belfast (Hybrid) Contract: Full-time, permanent Eligibility: UK work authorisation required We're looking for a Staff Data Engineer to join a growing engineering team building large-scale, data-driven platforms. This is a senior role with real scope to influence how data systems are designed, scaled and used across the business. You'll work closely with engineering, product and analytics teams, helping turn complex data requirements into reliable, …",
+      "contract_type": "permanent"
+    },
+    {
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "Northern Ireland",
+          "Belfast"
+        ],
+        "display_name": "Belfast, Northern Ireland"
+      },
+      "description": "We're hiring a Senior Data Engineer for a globally leading FinTech company, as part of an exciting growth period. They're looking for someone to design and optimise data pipelines that power market abuse surveillance across trading and communications platforms. This role focuses on ensuring data reliability, completeness, scalability, and regulatory compliance across structured and unstructured data sources. You'll work across engineering and operations to support critical surveillance systems …",
+      "salary_is_predicted": "0",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVkdvVGw3SXQ4UkdxanJKclR1SlQ5dyIsImkiOiI1NjUzMjI1MzI2In0.gK35S6lIuR7mw0ZFMJLjK0L_IKC8dOb3jYhTrypnd5I",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5653225326?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=C0A3C627271977909A832C21D78B6F28C92ED538",
+      "salary_min": 60000,
+      "id": "5653225326",
+      "created": "2026-03-04T03:13:47Z",
+      "salary_max": 60000,
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "company": {
+        "display_name": "MCS Group",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "title": "Senior Data Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job"
+    },
+    {
+      "created": "2026-03-12T12:31:52Z",
+      "id": "5662344362",
+      "salary_min": 80000,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "display_name": "MCS Group",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "title": "Senior Data Engineer",
+      "salary_max": 80000,
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "description": "Senior Data Engineer MCS Group is working with a growing technology team in Belfast who are looking to bring in a Senior Data Engineer to help build and scale a modern data platform that supports analytics and AI-driven products. This role will sit within an established engineering team and focus on designing and developing robust data pipelines, improving data infrastructure, and helping the business make better use of its data. This is a great opportunity for someone who enjoys working with m…",
+      "location": {
+        "display_name": "Belfast, Northern Ireland",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "Northern Ireland",
+          "Belfast"
+        ]
+      },
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5662344362?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=172DC58F0693FAE03ECF7E3785F008655988E1C1",
+      "salary_is_predicted": "0",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVkdvVGw3SXQ4UkdxanJKclR1SlQ5dyIsImkiOiI1NjYyMzQ0MzYyIn0.e3jMxKWvGBljinfGCmNRg8HnGxxBNy7hsWTfPrSlUJA"
+    },
+    {
+      "description": "At Bazaarvoice, we create smart shopping experiences. Through our expansive global network, product-passionate community & enterprise technology, we connect thousands of brands and retailers with billions of consumers. Our solutions enable brands to connect with consumers and collect valuable user-generated content, at an unprecedented scale. This content achieves global reach by leveraging our extensive and ever-expanding retail, social & search syndication network. And we make it easy for bra…",
+      "location": {
+        "area": [
+          "UK",
+          "Northern Ireland",
+          "Belfast"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Belfast, Northern Ireland"
+      },
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5663148530?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=4A8D2CD664828BFC86A5179AAC49F2A60198C355",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVkdvVGw3SXQ4UkdxanJKclR1SlQ5dyIsImkiOiI1NjYzMTQ4NTMwIn0.TT2xial6pnUGkvTS_nh1lehpuqdGxfw6ESY9zfTWliw",
+      "salary_is_predicted": "1",
+      "created": "2026-03-13T03:40:41Z",
+      "id": "5663148530",
+      "salary_min": 42225.39,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Bazaarvoice Ltd"
+      },
+      "title": "Staff Data Engineer",
+      "salary_max": 42225.39,
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      }
+    },
+    {
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5669455412?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=D30ECD40AA0BD32F6AD10CF7BC2F654FD9333E84",
+      "salary_is_predicted": "0",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Lead Data Engineer - Databricks",
+      "created": "2026-03-17T11:07:04Z",
+      "salary_min": 75000,
+      "latitude": 51.262501,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTY2OTQ1NTQxMiIsInMiOiJWR29UbDdJdDhSR3FqckpyVHVKVDl3In0.a-MYZkCG4YSO-XbKthT2ji3IQizefB417bO2qF_zbhM",
+      "location": {
+        "display_name": "Basingstoke, Hampshire",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "South East England",
+          "Hampshire",
+          "Basingstoke"
+        ]
+      },
+      "description": "Lead Data Engineer - Databricks - £75-80k  bonus  benefits - Basingstoke 3 days a week The Opportunity: We are looking for a Lead Data Engineer with good Databricks expeirence to join a Basingstoke based organisation who are investing heavily in their Digital Transformation Programme. The Role: You'll play a proactive role in the delivery of next-generation data platforms, will manage / mentor the existing person and drive the design, development and governance of the data pipelines. You'll be …",
+      "contract_type": "permanent",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "JLA Resourcing Ltd"
+      },
+      "salary_max": 75000,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "longitude": -1.08402,
+      "id": "5669455412"
+    },
+    {
+      "latitude": 51.503378,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTY0NDgzMTA0OCIsInMiOiJWR29UbDdJdDhSR3FqckpyVHVKVDl3In0.ahQ4StLqZlh39Cd60WQIH5rODpoZG-thNHRSdmaNqJ8",
+      "description": "We started our journey back in 2005, building the first ever peer-to-peer lending company. Fast forward to 2020 and we launched Zopa Bank. A bank that listens to what our customers don’t like about finance and does the opposite. We’re redefining what it feels like to work in finance. Our vision for a new era of banking puts people front and centre — we’ve built a business that empowers everyone to aim high, every day, to move finance forward. We’re incredibly proud of our achievements and none …",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "London"
+        ],
+        "display_name": "London, UK"
+      },
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "salary_max": 65290.52,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Zopa Bank"
+      },
+      "id": "5644831048",
+      "longitude": -0.139134,
+      "salary_is_predicted": "1",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5644831048?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=38AEB717F3B7F4699D08645305F619531205CE17",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Data Engineer",
+      "salary_min": 65290.52,
+      "contract_time": "full_time",
+      "created": "2026-02-25T12:57:33Z"
+    },
+    {
+      "title": "Data Engineer (Postgres)",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "created": "2026-04-01T10:08:39Z",
+      "contract_time": "full_time",
+      "salary_min": 55695.69,
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5685198956?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=98E75CCD0E953A012E5EED3A15C9B43A23A682DE",
+      "salary_is_predicted": "1",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Leidos"
+      },
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "salary_max": 55695.69,
+      "longitude": -0.767213,
+      "id": "5685198956",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVkdvVGw3SXQ4UkdxanJKclR1SlQ5dyIsImkiOiI1Njg1MTk4OTU2In0.bElgH0igt-Ty-HhLmIa2VIVT2XwIdr5NzaDrsrTDOdU",
+      "latitude": 51.287563,
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "South East England",
+          "Hampshire",
+          "Farnborough"
+        ],
+        "display_name": "Farnborough, Hampshire"
+      },
+      "description": "Description Data Engineer (Postgres Database administration) Location: Farnborough, with flexibility to work from home dependent on business demands Salary: £47,000 - £61,000 Clearance requirements: For this position you must have been a UK resident for at least 10 years in order to meet the security clearance residency criteria Join our UK Team who are committed to a Mission! The Role: We are looking for an experienced Data Engineer to join us on a permanent basis. We need talented individuals…",
+      "contract_type": "permanent"
+    },
+    {
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5682199522?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=6AD1317681272D171AF7259E92222EF8C772E501",
+      "salary_is_predicted": "0",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTY4MjE5OTUyMiIsInMiOiJWR29UbDdJdDhSR3FqckpyVHVKVDl3In0.oLz2KExcfHvZqyWLBSzZfD8HDMayzWex5SZ1Fq0e3nM",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "North West England",
+          "Greater Manchester",
+          "Manchester"
+        ],
+        "display_name": "Manchester, Greater Manchester"
+      },
+      "description": "Head of Data Engineering Asset Management Location: Manchester Working: 3 days onsite (Tues-Thurs) Salary: £130k  extensive package (TC circa £200k) The Role Leading multiple teams of Data, DataOps & MLOps Engineers within a global asset manager's European Data & Analytics function. You'll own the data engineering strategy, driving the build of AI-ready, cloud-native data platforms that power analytics, data science and business decision-making across the UK & Europe. This is a senior leadershi…",
+      "contract_type": "permanent",
+      "title": "Head of Data Engineering",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "McGregor Boyall Associates Limited"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "salary_max": 100000,
+      "created": "2026-03-29T12:57:33Z",
+      "salary_min": 100000,
+      "id": "5682199522"
+    },
+    {
+      "company": {
+        "display_name": "McGregor Boyall Associates Limited",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "title": "Data Engineering Manager",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "salary_max": 100000,
+      "created": "2026-03-30T17:05:17Z",
+      "salary_min": 100000,
+      "id": "5683233694",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5683233694?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=08C59F9769A29EAF81D9A5958C52752C7FB56E62",
+      "salary_is_predicted": "0",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTY4MzIzMzY5NCIsInMiOiJWR29UbDdJdDhSR3FqckpyVHVKVDl3In0.LCB1YASL_ynKIvxyaSp6pfEFKzHbMWtSl9_VtTrQk_8",
+      "description": "Data Engineering Manager Asset Management Location: Manchester Working: 3 days onsite (Tues-Thurs) Salary: £100k  extensive package (TC circa £150k) The Role Leading a team of Data, DataOps & MLOps Engineers within a global asset manager's European Data function. You'll drive delivery of scalable, cloud-based data solutions, supporting analytics, data science and business decision-making across the UK & EU. This is a management role with a small amount of hands on work possible. Key Responsibil…",
+      "location": {
+        "area": [
+          "UK",
+          "North West England",
+          "Greater Manchester",
+          "Manchester"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Manchester, Greater Manchester"
+      },
+      "contract_type": "permanent"
+    },
+    {
+      "description": "About the role Working in our Data and Analytics Delivery department, the Data Engineer will join the group on a 12-month fixed term contract to focus on the migration and integration of data into our new ecosystem. The Data Engineer will be designing, developing and testing quality data engineering solutions and will look to challenge and improve our processes, tools and approach. The person in post will undertake review and assurance activity, providing other team members with guidance on des…",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "North West England",
+          "Greater Manchester",
+          "Manchester"
+        ],
+        "display_name": "Manchester, Greater Manchester"
+      },
+      "contract_type": "permanent",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5671229817?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=386CE2E2935EAD7B150755245E4356E814879C61",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTY3MTIyOTgxNyIsInMiOiJWR29UbDdJdDhSR3FqckpyVHVKVDl3In0.V3qKIySfR7iEyWwrBBQd7ar9rtqLRMBuy9dyY8-r8AE",
+      "salary_is_predicted": "0",
+      "created": "2026-03-18T21:12:48Z",
+      "id": "5671229817",
+      "salary_min": 50000,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Data Engineer - AWS",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Coventry Building Society"
+      },
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "salary_max": 50000
+    },
+    {
+      "salary_is_predicted": "1",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5679242429?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=244C0E75A3A98B2F319CA1FE6FFF3BC0DB5ED843",
+      "title": "Data Engineer - AWS",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_min": 42454.94,
+      "created": "2026-03-26T11:47:37Z",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVkdvVGw3SXQ4UkdxanJKclR1SlQ5dyIsImkiOiI1Njc5MjQyNDI5In0.Me8YyY43Q9vh8jWFkp6t7QslsdGqPnaiRudYtdeawBU",
+      "latitude": 52.429068,
+      "contract_type": "permanent",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "West Midlands",
+          "Coventry",
+          "Walsgrave On Sowe"
+        ],
+        "display_name": "Walsgrave On Sowe, Coventry"
+      },
+      "description": "Working in our Data and Analytics Delivery department, the Data Engineer will join the group on a 12-month fixed term contract to focus on the migration and integration of data into our new ecosystem. The Data Engineer will be designing, developing and testing quality data engineering solutions and will look to challenge and improve our processes, tools and approach. The person in post will undertake review and assurance activity, providing other team members with guidance on design, build and …",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "salary_max": 42454.94,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Coventry Building Society"
+      },
+      "id": "5679242429",
+      "longitude": -1.432156
+    },
+    {
+      "contract_type": "permanent",
+      "location": {
+        "area": [
+          "UK",
+          "North West England",
+          "Greater Manchester",
+          "Manchester"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Manchester, Greater Manchester"
+      },
+      "description": "Working in our Data and Analytics Delivery department, the Data Engineer will join the group on a 12-month fixed term contract to focus on the migration and integration of data into our new ecosystem. The Data Engineer will be designing, developing and testing quality data engineering solutions and will look to challenge and improve our processes, tools and approach. The person in post will undertake review and assurance activity, providing other team members with guidance on design, build and …",
+      "salary_is_predicted": "1",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVkdvVGw3SXQ4UkdxanJKclR1SlQ5dyIsImkiOiI1Njc5MjQyNDI4In0.cva03m2yw0mqfsuu1Wnj-G_IW4i_sjpYYgBWvk6Xrmk",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5679242428?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=FD60AD30576A3A12A04134B939B3310B488800C2",
+      "id": "5679242428",
+      "salary_min": 43972.19,
+      "created": "2026-03-26T11:47:37Z",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "salary_max": 43972.19,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Data Engineer - AWS",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Coventry Building Society"
+      }
+    },
+    {
+      "salary_is_predicted": "1",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5672926089?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=1C5700FF7463135493726AC4A861F6C4197E0C10",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Senior Data Engineer",
+      "salary_min": 60637.38,
+      "created": "2026-03-20T09:18:34Z",
+      "latitude": 52.2369,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVkdvVGw3SXQ4UkdxanJKclR1SlQ5dyIsImkiOiI1NjcyOTI2MDg5In0.bVpJtGyle94m9XJoYr5r6Gi9EgX2vrA0MygsozAexZM",
+      "contract_type": "permanent",
+      "location": {
+        "display_name": "Northampton, Northamptonshire",
+        "area": [
+          "UK",
+          "East Midlands",
+          "Northamptonshire",
+          "Northampton"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "description": "EXL (NASDAQ: EXLS) is a global data and AI company that offers services and solutions to reinvent client business models, drive better outcomes and unlock growth with speed. Bringing together domain expertise with robust data, powerful analytics, cloud and AI to create agile, scalable solutions and execute complex operations for the worlds leading corporations. EXL was founded on the core values of innovation, collaboration, excellence, integrity and respect, creating value from data to ensure …",
+      "salary_max": 60637.38,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "EXL Service"
+      },
+      "id": "5672926089",
+      "longitude": -0.897391
+    },
+    {
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "83zero Limited"
+      },
+      "salary_max": 80000,
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "longitude": -0.02806,
+      "id": "5671229826",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTY3MTIyOTgyNiIsInMiOiJWR29UbDdJdDhSR3FqckpyVHVKVDl3In0.Z3xfG5aEkAZeaPVB0logsAWLalenrb2nJ7WfDOeAj_8",
+      "latitude": 51.451818,
+      "description": "Company Overview We are working with an innovative organisation that recognises the increasing complexity of project delivery. Since 2013, our client has been helping companies of all sizes improve the way projects are delivered. Their mission is to become the number one provider of innovative project solutions, driven by a community of experienced, caring, and passionate professionals who are committed to improving project delivery. Why Join Our Client? Our client is currently in an exciting p…",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "London",
+          "South East London"
+        ],
+        "display_name": "South East London, London"
+      },
+      "contract_type": "permanent",
+      "title": "Senior Data Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "created": "2026-03-18T21:12:48Z",
+      "salary_min": 80000,
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5671229826?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=F4F3CDE6B1827691C2042F0115C9275C2310E95B",
+      "salary_is_predicted": "0"
+    },
+    {
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTYyNjM0MjA0NSIsInMiOiJWR29UbDdJdDhSR3FqckpyVHVKVDl3In0.COdXgMYF_j-M78fXKY2yJRke_-dRpiR-E3TAhXYLmC4",
+      "latitude": 51.4969,
+      "contract_type": "permanent",
+      "description": "Are you a Data Engineer passionate about building scalable, cloud-first data platforms that power business insights and innovation? Our client is seeking an experienced engineer to design robust, secure, and future-ready data solutions that support analytics, AI, and strategic decision-making. What Youll Do: Build, test, and maintain ETL/ELT pipelines for structured and unstructured data. Design and optimise data warehouses, lakes, and cloud-native platforms . Implement monitoring, security, an…",
+      "location": {
+        "display_name": "Victoria, South West London",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "London",
+          "South West London",
+          "Victoria"
+        ]
+      },
+      "salary_max": 85000,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "company": {
+        "display_name": "Lynx Recruitment Limited",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "id": "5626342045",
+      "longitude": -0.143916,
+      "salary_is_predicted": "0",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5626342045?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=89AC4FC09CECE581DC4C5D5F403F2F401DA1F499",
+      "title": "Senior Data Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_min": 85000,
+      "created": "2026-02-12T18:56:04Z"
+    },
+    {
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5679386342?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=7FFC63B14D0AC9E6E5BA63F002F8712FD3D39F46",
+      "salary_is_predicted": "1",
+      "title": "Senior Data Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "created": "2026-03-26T20:10:18Z",
+      "salary_min": 74049.72,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTY3OTM4NjM0MiIsInMiOiJWR29UbDdJdDhSR3FqckpyVHVKVDl3In0.HebwnKQ9MxMGE5k32P12Svuxvs8ZS6t1fOEiUaeF3wk",
+      "latitude": 53.410801,
+      "location": {
+        "display_name": "Liverpool, Merseyside",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "North West England",
+          "Merseyside",
+          "Liverpool"
+        ]
+      },
+      "description": "About Matalan From humble beginnings to disruptive innovations in the retail industry, find out about how Matalan is ever-evolving here. We know as a team, we are stronger together we champion equality for all and make lasting connections that go beyond work. We thrive off our inclusive culture, encouraging our colleagues to bring their true selves to work and contributing to collective creativity, open-mindedness and growth. We want give every candidate the opportunity to perform at their best…",
+      "contract_type": "permanent",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Matalan"
+      },
+      "salary_max": 74049.72,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "longitude": -2.97784,
+      "id": "5679386342"
+    },
+    {
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5677701417?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=5C4C919ECA5A19985DE01109CFCE839D06763BCB",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTY3NzcwMTQxNyIsInMiOiJWR29UbDdJdDhSR3FqckpyVHVKVDl3In0.oM4pK536FXShEYoUm7g8p0g31YhSrIEelH-o6Z0ZoEc",
+      "salary_is_predicted": "0",
+      "location": {
+        "display_name": "Belfast, Northern Ireland",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "Northern Ireland",
+          "Belfast"
+        ]
+      },
+      "description": "Job description. Data Engineer - Cloud Location: Belfast (Hybrid) Eligibility: UK work authorisation required (no sponsorship available) We're hiring a Data Engineer to join a high impact team responsible for building and maintaining data pipelines that power critical analytics and monitoring systems. This is a role at the intersection of data engineering, cloud, and operations, working with large-scale structured and unstructured datasets in a fast-paced environment. You'll play a key role in …",
+      "title": "Cloud Data Engineer (AWS)",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Ocho"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_max": 55000,
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "created": "2026-03-25T03:52:17Z",
+      "salary_min": 55000,
+      "id": "5677701417"
+    },
+    {
+      "created": "2026-03-31T23:38:29Z",
+      "longitude": -0.139134,
+      "salary_min": 75000,
+      "id": "5684550587",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "National Theatre"
+      },
+      "title": "Head of Data Engineering",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_max": 75000,
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "description": "The National Theatre is evolving its Data & Insights capability as part of an organisation-wide ambition to unlock the value of data across audience engagement, ticketing, fundraising, digital platforms, and operations. We are in the early stages of establishing a modern, cloud-based Lakehouse platform using Microsoft Fabric. While initial foundations are in place, much of the data platform, modelling, and engineering standards are still to be built. As Head of Data Engineering, you will play a…",
+      "location": {
+        "area": [
+          "UK",
+          "London"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "London, UK"
+      },
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5684550587?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=6EB5425C0E94A3CF17F7AAC9C336796A20A7899D",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVkdvVGw3SXQ4UkdxanJKclR1SlQ5dyIsImkiOiI1Njg0NTUwNTg3In0.8MMTWsqr4ezItqVCSBTFUWD5jEX7UazbR_uITAn-bSs",
+      "salary_is_predicted": "0",
+      "latitude": 51.503378
+    },
+    {
+      "created": "2026-03-09T13:17:05Z",
+      "contract_time": "full_time",
+      "salary_min": 50000,
+      "id": "5659409678",
+      "title": "Data Engineer",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "FryerMiles Recruitment"
+      },
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "salary_max": 60000,
+      "location": {
+        "area": [
+          "UK",
+          "South West England",
+          "Bristol"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Bristol, South West England"
+      },
+      "description": "Data Engineer – Bristol (hybrid) - £50,000 to £60,000 per year FryerMiles are delighted to be working with a brilliant and ambitious Consultancy to assist with their recruitment of a Data Engineer to join their team based in Bristol. The successful candidate will join a team of professionals supporting public sector organisations in developing and growing data and AI services. Responsibilities include but not limited to: The set up of data platforms, including data warehouses, lakehouses, datab…",
+      "contract_type": "permanent",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5659409678?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=AB5DE39FAD3FF9E297670C49DAFD9FB488947416",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTY1OTQwOTY3OCIsInMiOiJWR29UbDdJdDhSR3FqckpyVHVKVDl3In0.tAe_9U_ewBfJvA4_SYd8iiOk55gsRKAwFnIyIFgXwCw",
+      "salary_is_predicted": "0"
+    },
+    {
+      "salary_is_predicted": "0",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVkdvVGw3SXQ4UkdxanJKclR1SlQ5dyIsImkiOiI1NjcyMDQ5NjA2In0.CY-lU9XMkz1i-05VDFCXcwz8q0TEy88hwiCbIszpsCA",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5672049606?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=CA66B6C37E5EF9B5111F74790D32F4DBAAD7AFDB",
+      "contract_type": "permanent",
+      "location": {
+        "display_name": "Manchester, Greater Manchester",
+        "area": [
+          "UK",
+          "North West England",
+          "Greater Manchester",
+          "Manchester"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "description": "Data Engineer £65,000 to £75,000 basic salary per annum plus an excellent benefits package including bonus, pension, 25 days holiday (can buy up to 10 additional days), two wellness days, two volunteering days, healthcare scheme, excellent career development plans (courses & certifications), hybrid working (1–2 days per week in the office), and more. Our client, a leading UK law firm ranked as one of the best companies to work for in the country, is seeking a Data Engineer to join their growing…",
+      "salary_max": 75000,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "company": {
+        "display_name": "Coaction Recruitment Ltd",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "title": "Data Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_min": 65000,
+      "id": "5672049606",
+      "created": "2026-03-19T16:11:51Z",
+      "contract_time": "full_time"
+    },
+    {
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Data Engineer",
+      "salary_min": 65000,
+      "contract_time": "full_time",
+      "created": "2026-03-19T16:11:52Z",
+      "salary_is_predicted": "0",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5672049640?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=307985161AF4F630A4F5F879D4D7434740B67DDD",
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "salary_max": 75000,
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Coaction Recruitment Ltd"
+      },
+      "id": "5672049640",
+      "longitude": -2.97784,
+      "latitude": 53.410801,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTY3MjA0OTY0MCIsInMiOiJWR29UbDdJdDhSR3FqckpyVHVKVDl3In0.uklaBwR7tnkP2wckx9u_M95xuc8BTFsHeG8hjQy8Q1c",
+      "contract_type": "permanent",
+      "description": "Data Engineer £65,000 to £75,000 basic salary per annum plus an excellent benefits package including bonus, pension, 25 days holiday (can buy up to 10 additional days), two wellness days, two volunteering days, healthcare scheme, excellent career development plans (courses & certifications), hybrid working (1–2 days per week in the office), and more. Our client, a leading UK law firm ranked as one of the best companies to work for in the country, is seeking a Data Engineer to join their growing…",
+      "location": {
+        "area": [
+          "UK",
+          "North West England",
+          "Merseyside",
+          "Liverpool"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Liverpool, Merseyside"
+      }
+    },
+    {
+      "longitude": -1.53911,
+      "id": "5668725554",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Michael Page Technology"
+      },
+      "salary_max": 66000,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "location": {
+        "display_name": "Harrogate, North Yorkshire",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "Yorkshire And The Humber",
+          "North Yorkshire",
+          "Harrogate"
+        ]
+      },
+      "description": "We have an excellent opportunity for a Data Engineer to join our team, We operate in the equipment rental sector and this role involves creating and maintaining data pipelines to support analytics and business insights. Based in Harrogate but with remote working, this permanent position offers the opportunity to work on innovative projects in a fast-evolving environment. Client Details This opportunity is with a medium-sized organisation in the equipment rental industry, known for its commitmen…",
+      "contract_type": "permanent",
+      "latitude": 53.990601,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVkdvVGw3SXQ4UkdxanJKclR1SlQ5dyIsImkiOiI1NjY4NzI1NTU0In0.gGyb1T0q_vqH8OtKC1wgz5uMHjSS7LWU_hoVFUkvUqQ",
+      "contract_time": "full_time",
+      "created": "2026-03-16T17:57:09Z",
+      "salary_min": 60000,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Data Engineer",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5668725554?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=217F5016F8EFF9075C07D415E5908CB3E39BD422",
+      "salary_is_predicted": "0"
+    },
+    {
+      "description": "Databricks Data Engineer Up to £75,000 I am currently recruiting for a Databricks Data Engineer to support the delivery of modern data platform and engineering programmes within a growing data focused consultancy. Working across a range of enterprise clients, this role focuses on designing and delivering scalable data solutions using the Databricks Data Platform. This position sits at the intersection of data architecture, engineering delivery and client engagement. You will be responsible for …",
+      "location": {
+        "display_name": "London, UK",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "London"
+        ]
+      },
+      "contract_type": "permanent",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5670131005?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=52030719D05364DE9D9AB4236B63D17CB5CF2CDA",
+      "salary_is_predicted": "0",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTY3MDEzMTAwNSIsInMiOiJWR29UbDdJdDhSR3FqckpyVHVKVDl3In0.eQrpEs9GAauXJgNDJ2MZZIesYfCoeIGLp0M_Zmh_HgE",
+      "contract_time": "full_time",
+      "created": "2026-03-18T00:05:31Z",
+      "id": "5670131005",
+      "salary_min": 60000,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "display_name": "Tenth Revolution Group",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "title": "Data Engineer",
+      "salary_max": 75000,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      }
+    },
+    {
+      "contract_type": "permanent",
+      "description": "Data Engineer Up to £75,000 About the Role I am seeking an experienced Data Engineer to support the design, development and optimisation of modern cloud-based data platform within a global manufacturing organisation specialising in the production of high-quality equipment. Sitting within a global data and analytics function, this role is central to managing the data platform and delivering high-quality reporting capabilities that support operational, financial and strategic decision-making acro…",
+      "location": {
+        "area": [
+          "UK",
+          "London"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "London, UK"
+      },
+      "salary_is_predicted": "0",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTY2MDk4OTAxOSIsInMiOiJWR29UbDdJdDhSR3FqckpyVHVKVDl3In0.hB1UrLr0N-LtSfk8rsOUSDHox_bOh3cDyLchOGUTcOo",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5660989019?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=53335C3D86C0802A261743807C3D38F04BA0BDC3",
+      "salary_min": 60000,
+      "id": "5660989019",
+      "created": "2026-03-10T21:19:20Z",
+      "contract_time": "full_time",
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "salary_max": 75000,
+      "company": {
+        "display_name": "Tenth Revolution Group",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "title": "Data Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job"
+    },
+    {
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5662939593?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=556E2F970DE793F9B807905497609A3C2B4C6FE8",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTY2MjkzOTU5MyIsInMiOiJWR29UbDdJdDhSR3FqckpyVHVKVDl3In0.YhyPT5MSycju3lZY6DkUdMUUcHT9-7XnIzg3-afubjU",
+      "salary_is_predicted": "0",
+      "description": "Data Engineer (II) | Snowflake & Microsoft Fabric Location: London Work Mode: Hybrid(1-2 days/week in Office) Duration: 6-Month Initial Contract Start Date: ASAP We are seeking a proactive Data Engineer (II) to build and scale high-performance data pipelines across Microsoft Fabric (OneLake) and Snowflake . This role is central to powering our BI, analytics, and AI/ML initiatives. The Role Build & Integrate: Develop complex ETL/ELT pipelines and implement OneLake interoperability between Fabric…",
+      "location": {
+        "display_name": "London, UK",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "London"
+        ]
+      },
+      "contract_type": "contract",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Randstad Technologies"
+      },
+      "title": "Data Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "salary_max": 84760,
+      "created": "2026-03-12T21:33:11Z",
+      "salary_min": 74100,
+      "id": "5662939593"
+    },
+    {
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Tenth Revolution Group"
+      },
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "salary_max": 80000,
+      "longitude": -1.78199,
+      "id": "5663510233",
+      "latitude": 51.558399,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVkdvVGw3SXQ4UkdxanJKclR1SlQ5dyIsImkiOiI1NjYzNTEwMjMzIn0.ksjQs2aYTaGk_pZcXi2G8_jDQMjhbltWusGWDyVy5Fs",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "South West England",
+          "Wiltshire",
+          "Swindon"
+        ],
+        "display_name": "Swindon, Wiltshire"
+      },
+      "description": "Data Engineer Up to £80,000 About the Role I am seeking a technically strong Data Engineer to support the development and scaling of a modern cloud-based data platform within a fast-growing B2B SaaS organisation that specialises in marketing data integrity. The company provides a platform that helps organisations automate and standardise the flow of lead and marketing data across multiple systems, improving data quality, transparency and operational efficiency. Working within a small but growin…",
+      "contract_type": "permanent",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Data Engineer",
+      "contract_time": "full_time",
+      "created": "2026-03-13T13:33:08Z",
+      "salary_min": 70000,
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5663510233?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=B91276CF5555960853E9DDACF7AC79E9CD009814",
+      "salary_is_predicted": "0"
+    },
+    {
+      "id": "5663508621",
+      "salary_min": 70000,
+      "contract_time": "full_time",
+      "created": "2026-03-13T13:30:16Z",
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "salary_max": 80000,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Data Engineer",
+      "company": {
+        "display_name": "Tenth Revolution Group",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "contract_type": "permanent",
+      "location": {
+        "display_name": "London, UK",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "London"
+        ]
+      },
+      "description": "Data Engineer Up to £80,000 About the Role I am seeking a technically strong Data Engineer to support the development and scaling of a modern cloud-based data platform within a fast-growing B2B SaaS organisation that specialises in marketing data integrity. The company provides a platform that helps organisations automate and standardise the flow of lead and marketing data across multiple systems, improving data quality, transparency and operational efficiency. Working within a small but growin…",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVkdvVGw3SXQ4UkdxanJKclR1SlQ5dyIsImkiOiI1NjYzNTA4NjIxIn0.DfYrsOwD8pVHSxDV5pd4WpQKxjBlLM7F5YBgfUtDXh0",
+      "salary_is_predicted": "0",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5663508621?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=CBE493A1F880010D2638E00AEB558ABACA0C0D26"
+    },
+    {
+      "contract_time": "full_time",
+      "created": "2026-03-13T13:36:21Z",
+      "id": "5663511388",
+      "salary_min": 70000,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Tenth Revolution Group"
+      },
+      "title": "Data Engineer",
+      "salary_max": 80000,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "description": "Data Engineer Up to £80,000 About the Role I am seeking a technically strong Data Engineer to support the development and scaling of a modern cloud-based data platform within a fast-growing B2B SaaS organisation that specialises in marketing data integrity. The company provides a platform that helps organisations automate and standardise the flow of lead and marketing data across multiple systems, improving data quality, transparency and operational efficiency. Working within a small but growin…",
+      "location": {
+        "display_name": "Cardiff County, Wales",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "Wales",
+          "Cardiff County"
+        ]
+      },
+      "contract_type": "permanent",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5663511388?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=67B5DC9C2B355CF6FF37CCFB8D07209E06E4E1B8",
+      "salary_is_predicted": "0",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVkdvVGw3SXQ4UkdxanJKclR1SlQ5dyIsImkiOiI1NjYzNTExMzg4In0.dNuyPBm9Z-A61oVJgU99kq2vzPRkuJUtwQmz88Sm3Mo"
+    },
+    {
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5663510375?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=03362EBA184E6381C719094D0CB55FD69C39B40F",
+      "salary_is_predicted": "0",
+      "contract_time": "full_time",
+      "created": "2026-03-13T13:33:35Z",
+      "salary_min": 70000,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Data Engineer",
+      "description": "Data Engineer Up to £80,000 About the Role I am seeking a technically strong Data Engineer to support the development and scaling of a modern cloud-based data platform within a fast-growing B2B SaaS organisation that specialises in marketing data integrity. The company provides a platform that helps organisations automate and standardise the flow of lead and marketing data across multiple systems, improving data quality, transparency and operational efficiency. Working within a small but growin…",
+      "location": {
+        "area": [
+          "UK",
+          "South East England",
+          "Oxfordshire",
+          "Oxford"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Oxford, Oxfordshire"
+      },
+      "contract_type": "permanent",
+      "latitude": 51.7523,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVkdvVGw3SXQ4UkdxanJKclR1SlQ5dyIsImkiOiI1NjYzNTEwMzc1In0.TEONrq5anE1qCE9wiBE7ipsfLv8-JbXwLJMfxMl0V0U",
+      "longitude": -1.25588,
+      "id": "5663510375",
+      "company": {
+        "display_name": "Tenth Revolution Group",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "salary_max": 80000
+    },
+    {
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVkdvVGw3SXQ4UkdxanJKclR1SlQ5dyIsImkiOiI1NjYzNTEwOTQ2In0.8FTW3-HOpQVLKnZAw07QcOwj8LxmUOSWY4KOCY63Ys0",
+      "latitude": 51.455002,
+      "contract_type": "permanent",
+      "location": {
+        "display_name": "Reading, Berkshire",
+        "area": [
+          "UK",
+          "South East England",
+          "Berkshire",
+          "Reading"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "description": "Data Engineer Up to £80,000 About the Role I am seeking a technically strong Data Engineer to support the development and scaling of a modern cloud-based data platform within a fast-growing B2B SaaS organisation that specialises in marketing data integrity. The company provides a platform that helps organisations automate and standardise the flow of lead and marketing data across multiple systems, improving data quality, transparency and operational efficiency. Working within a small but growin…",
+      "category": {
+        "tag": "it-jobs",
+        "label": "IT Jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "salary_max": 80000,
+      "company": {
+        "display_name": "Tenth Revolution Group",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "id": "5663510946",
+      "longitude": -0.969088,
+      "salary_is_predicted": "0",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5663510946?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=0B231E251E4792C069C34D4F8A95FD53DF77D9A8",
+      "title": "Data Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_min": 70000,
+      "created": "2026-03-13T13:35:12Z",
+      "contract_time": "full_time"
+    },
+    {
+      "salary_is_predicted": "0",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5663510622?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=17A2FCF0205EF3005E710FD2FAB35085F4255008",
+      "salary_min": 70000,
+      "created": "2026-03-13T13:34:17Z",
+      "contract_time": "full_time",
+      "title": "Data Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "contract_type": "permanent",
+      "description": "Data Engineer Up to £80,000 About the Role I am seeking a technically strong Data Engineer to support the development and scaling of a modern cloud-based data platform within a fast-growing B2B SaaS organisation that specialises in marketing data integrity. The company provides a platform that helps organisations automate and standardise the flow of lead and marketing data across multiple systems, improving data quality, transparency and operational efficiency. Working within a small but growin…",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "South East England",
+          "Buckinghamshire",
+          "Milton Keynes"
+        ],
+        "display_name": "Milton Keynes, Buckinghamshire"
+      },
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTY2MzUxMDYyMiIsInMiOiJWR29UbDdJdDhSR3FqckpyVHVKVDl3In0.WE1Pn9nhNiueHWZOgUWT6xAp3yxij84zQQMrjasSV7E",
+      "latitude": 52.042198,
+      "id": "5663510622",
+      "longitude": -0.7047,
+      "salary_max": 80000,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Tenth Revolution Group"
+      }
+    },
+    {
+      "created": "2026-03-13T13:33:00Z",
+      "contract_time": "full_time",
+      "salary_min": 70000,
+      "title": "Data Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5663510198?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=CFBD6FCC0026BDA3C6C46DB79402EFD7FD663190",
+      "salary_is_predicted": "0",
+      "longitude": -1.40323,
+      "id": "5663510198",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Tenth Revolution Group"
+      },
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "salary_max": 80000,
+      "location": {
+        "display_name": "Southampton, Hampshire",
+        "area": [
+          "UK",
+          "South East England",
+          "Hampshire",
+          "Southampton"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location"
+      },
+      "description": "Data Engineer Up to £80,000 About the Role I am seeking a technically strong Data Engineer to support the development and scaling of a modern cloud-based data platform within a fast-growing B2B SaaS organisation that specialises in marketing data integrity. The company provides a platform that helps organisations automate and standardise the flow of lead and marketing data across multiple systems, improving data quality, transparency and operational efficiency. Working within a small but growin…",
+      "contract_type": "permanent",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVkdvVGw3SXQ4UkdxanJKclR1SlQ5dyIsImkiOiI1NjYzNTEwMTk4In0.If4P6yvfis6WKBwB_53ZkOV-Up3TlN_b9RXYOnFjopU",
+      "latitude": 50.904999
+    },
+    {
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Data Engineer",
+      "company": {
+        "display_name": "Tenth Revolution Group",
+        "__CLASS__": "Adzuna::API::Response::Company"
+      },
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "label": "IT Jobs",
+        "tag": "it-jobs"
+      },
+      "salary_max": 80000,
+      "contract_time": "full_time",
+      "created": "2026-03-13T13:31:17Z",
+      "id": "5663509114",
+      "salary_min": 70000,
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5663509114?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=E40D6B0CBD6B22C9A3706E693F7558A08357C62A",
+      "salary_is_predicted": "0",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVkdvVGw3SXQ4UkdxanJKclR1SlQ5dyIsImkiOiI1NjYzNTA5MTE0In0.7TWzzKvs8oic4WaB4SlX7e0gPYYcSXC7mcaPFIFiikU",
+      "location": {
+        "display_name": "Bristol, South West England",
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "South West England",
+          "Bristol"
+        ]
+      },
+      "description": "Data Engineer Up to £80,000 About the Role I am seeking a technically strong Data Engineer to support the development and scaling of a modern cloud-based data platform within a fast-growing B2B SaaS organisation that specialises in marketing data integrity. The company provides a platform that helps organisations automate and standardise the flow of lead and marketing data across multiple systems, improving data quality, transparency and operational efficiency. Working within a small but growin…",
+      "contract_type": "permanent"
+    },
+    {
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Oscar Technology"
+      },
+      "title": "Data Engineer",
+      "salary_max": 156000,
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "created": "2026-03-26T22:12:39Z",
+      "id": "5679738853",
+      "salary_min": 130000,
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5679738853?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=1BA1BA12BB59C75A3F6FF00A5ACB36247706806A",
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTY3OTczODg1MyIsInMiOiJWR29UbDdJdDhSR3FqckpyVHVKVDl3In0.Zh9iyUkYakcQlkPzDiCVEisdwn9DSPL2vr65fK7DYNY",
+      "salary_is_predicted": "0",
+      "location": {
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "area": [
+          "UK",
+          "North West England",
+          "Greater Manchester",
+          "Manchester"
+        ],
+        "display_name": "Manchester, Greater Manchester"
+      },
+      "description": "Data Engineer | £500 - £600 p/day | Contract (Inside IR35) | 6 Months | Manchester (Hybrid) Our client is looking for a talented Data Engineer to help design, build and maintain reliable, scalable data pipelines that power analytics, reporting and operational insights. What you'll do: Design and maintain robust data pipelines integrating data from operational systems, APIs and third-party platforms Build batch and near-real-time ingestion processes with strong monitoring, logging and error hand…",
+      "contract_type": "contract"
+    },
+    {
+      "salary_max": 38000,
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "Rise Technical Recruitment Limited"
+      },
+      "id": "5656481506",
+      "longitude": -2.07131,
+      "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVkdvVGw3SXQ4UkdxanJKclR1SlQ5dyIsImkiOiI1NjU2NDgxNTA2In0.YGpv1s_6JjFERtK5kypMN9q8x2qYm20Mq-psCoQPgZ0",
+      "latitude": 51.897999,
+      "contract_type": "permanent",
+      "location": {
+        "area": [
+          "UK",
+          "South West England",
+          "Gloucestershire",
+          "Cheltenham"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Cheltenham, Gloucestershire"
+      },
+      "description": "Data Engineer Cheltenham (Hybrid - 2-3 days onsite) £32,000 - £38,000  Bonus  35 Days Holiday  Hybrid Working  Share Plan  Up to 10 % Pension  Training  ProgressionThis is an excellent opportunity for someone with early experience in data engineering to build a long-term career supporting engineering systems and enterprise data platforms within a globally operating organisation.You will join a collaborative data and engineering systems team where you will gain exposure to large-scale product an…",
+      "title": "Data Engineer",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "salary_min": 32000,
+      "created": "2026-03-06T18:49:02Z",
+      "contract_time": "full_time",
+      "salary_is_predicted": "0",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5656481506?se=VGoTl7It8RGqjrJrTuJT9w&utm_medium=api&utm_source=09b0576c&v=A35ADBF73C27AB322A538AADD0CD064EC09B4CD2"
+    }
+  ],
+  "__CLASS__": "Adzuna::API::Response::JobSearchResults"
+}

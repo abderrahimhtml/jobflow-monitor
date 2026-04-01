@@ -1,0 +1,10 @@
+**`requirements.txt`**
+```
+requests
+pandas
+pyarrow
+pydantic
+duckdb
+python-dotenv
+dagster
+dagster-webserver
